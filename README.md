@@ -1,4 +1,4 @@
-## 2026.11.30 本月最佳开源项目🔝:cleanyourtv
+## 2026.12.31 本月最佳开源项目🔝:dsh-Go
 
 <h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">关注社区</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
@@ -15,341 +15,334 @@
 - **喜欢分享&关注开源, +微信: open_github**
 
 
-> 🏆2026.11.30月榜最佳项目前5名
+> 🏆2026.12.31月榜最佳项目前5名
 
-- **榜单增长第1名 : Gathin23/cleanyourtv  **
-    - 开源地址：https://github.com/Gathin23/cleanyourtv
-    - 📅 开源时间：2026-10-20
-    - ⭐ 总星标数量：61193⭐
-    - 🔺 月Star增长量：56153⭐
-    - 📝 项目描述: Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
-- **榜单增长第2名 : pingdotgg/t3code  **
-    - 开源地址：https://github.com/pingdotgg/t3code
-    - 📅 开源时间：2026-02-09
-    - ⭐ 总星标数量：80726⭐
-    - 🔺 月Star增长量：54361⭐
-    - 📝 项目描述: The best way to control Claude Code, Codex and more from any computer or phone
-- **榜单增长第3名 : cloudflare/security-audit-skill  **
-    - 开源地址：https://github.com/cloudflare/security-audit-skill
-    - 📅 开源时间：2026-06-18
-    - ⭐ 总星标数量：78760⭐
-    - 🔺 月Star增长量：51214⭐
-    - 📝 项目描述: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
-- **榜单增长第4名 : boykopovar/AnyPS5  **
-    - 开源地址：https://github.com/boykopovar/AnyPS5
-    - 📅 开源时间：2026-08-04
-    - ⭐ 总星标数量：62070⭐
-    - 🔺 月Star增长量：36037⭐
-    - 📝 项目描述: Tool for automatic PS5 executables porting to Linux and Windows
-- **榜单增长第5名 : heygen-com/hyperframes  **
-    - 开源地址：https://github.com/heygen-com/hyperframes
-    - 📅 开源时间：2026-03-10
-    - ⭐ 总星标数量：90728⭐
-    - 🔺 月Star增长量：30451⭐
-    - 📝 项目描述: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+- **榜单增长第1名 : ccch1mneyyy/dsh-Go  **
+    - 开源地址：https://github.com/ccch1mneyyy/dsh-Go
+    - 📅 开源时间：2026-10-31
+    - ⭐ 总星标数量：85906⭐
+    - 🔺 月Star增长量：57779⭐
+    - 📝 项目描述: dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
+- **榜单增长第2名 : walidboulanouar/freefall  **
+    - 开源地址：https://github.com/walidboulanouar/freefall
+    - 📅 开源时间：2026-12-16
+    - ⭐ 总星标数量：47612⭐
+    - 🔺 月Star增长量：41478⭐
+    - 📝 项目描述: The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+- **榜单增长第3名 : wrong-nebula/forma  **
+    - 开源地址：https://github.com/wrong-nebula/forma
+    - 📅 开源时间：2026-12-04
+    - ⭐ 总星标数量：42421⭐
+    - 🔺 月Star增长量：37548⭐
+    - 📝 项目描述: A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+- **榜单增长第4名 : anthropics/rattle  **
+    - 开源地址：https://github.com/anthropics/rattle
+    - 📅 开源时间：2026-12-19
+    - ⭐ 总星标数量：34540⭐
+    - 🔺 月Star增长量：27299⭐
+    - 📝 项目描述: 
+- **榜单增长第5名 : tiann/iDroid  **
+    - 开源地址：https://github.com/tiann/iDroid
+    - 📅 开源时间：2026-12-11
+    - ⭐ 总星标数量：24036⭐
+    - 🔺 月Star增长量：19355⭐
+    - 📝 项目描述: Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
 
 
-<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.11.01-2026.11.30 月榜排行</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
+<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.12.02-2026.12.31 月榜排行</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
 
 | 排名        |  项目名          | Star⭐         | 上月增长量   |
 |------------|---------------|---------------- |-------------|
-| 1 |  [Gathin23/cleanyourtv](https://github.com/Gathin23/cleanyourtv)| 61.2k | 🔺56153 |
-| 2 |  [pingdotgg/t3code](https://github.com/pingdotgg/t3code)| 80.7k | 🔺54361 |
-| 3 |  [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)| 78.8k | 🔺51214 |
-| 4 |  [boykopovar/AnyPS5](https://github.com/boykopovar/AnyPS5)| 62.1k | 🔺36037 |
-| 5 |  [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)| 90.7k | 🔺30451 |
-| 6 |  [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)| 32.6k | 🔺30208 |
-| 7 |  [storytold/artcraft](https://github.com/storytold/artcraft)| 42.4k | 🔺28530 |
-| 8 |  [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy)| 29.4k | 🔺26203 |
-| 9 |  [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)| 73.7k | 🔺26049 |
-| 10 |  [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi)| 58.8k | 🔺25926 |
-| 11 |  [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)| 24.7k | 🔺22546 |
-| 12 |  [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)| 63.2k | 🔺22126 |
-| 13 |  [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master)| 80.5k | 🔺21230 |
-| 14 |  [Nutlope/hallmark](https://github.com/Nutlope/hallmark)| 61.5k | 🔺20765 |
-| 15 |  [facebook/astryx](https://github.com/facebook/astryx)| 33.3k | 🔺19734 |
-| 16 |  [heydamir/unslop](https://github.com/heydamir/unslop)| 22.2k | 🔺18774 |
-| 17 |  [blader/humanizer](https://github.com/blader/humanizer)| 73.9k | 🔺18517 |
-| 18 |  [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view)| 67k | 🔺17466 |
-| 19 |  [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)| 73.3k | 🔺15958 |
-| 20 |  [storytold/wordcraft](https://github.com/storytold/wordcraft)| 18.6k | 🔺15503 |
-| 21 |  [DuarteSantos8/openGym](https://github.com/DuarteSantos8/openGym)| 24.2k | 🔺15068 |
-| 22 |  [emilkowalski/skills](https://github.com/emilkowalski/skills)| 60k | 🔺15010 |
-| 23 |  [Donchitos/Claude-Code-Game-Studios](https://github.com/Donchitos/Claude-Code-Game-Studios)| 41.4k | 🔺14672 |
-| 24 |  [deepseek-ai/DeepInfer](https://github.com/deepseek-ai/DeepInfer)| 26.4k | 🔺14457 |
-| 25 |  [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)| 66.2k | 🔺14387 |
-| 26 |  [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch)| 80.5k | 🔺14377 |
-| 27 |  [JustVugg/colibri](https://github.com/JustVugg/colibri)| 53.6k | 🔺12601 |
-| 28 |  [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)| 75.6k | 🔺11737 |
-| 29 |  [pengchujin/aerial-tv](https://github.com/pengchujin/aerial-tv)| 13.4k | 🔺11367 |
-| 30 |  [MadsLorentzen/ai-job-search](https://github.com/MadsLorentzen/ai-job-search)| 73.6k | 🔺11266 |
+| 1 |  [ccch1mneyyy/dsh-Go](https://github.com/ccch1mneyyy/dsh-Go)| 85.9k | 🔺57779 |
+| 2 |  [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall)| 47.6k | 🔺41478 |
+| 3 |  [wrong-nebula/forma](https://github.com/wrong-nebula/forma)| 42.4k | 🔺37548 |
+| 4 |  [anthropics/rattle](https://github.com/anthropics/rattle)| 34.5k | 🔺27299 |
+| 5 |  [tiann/iDroid](https://github.com/tiann/iDroid)| 24k | 🔺19355 |
+| 6 |  [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)| 88.4k | 🔺17732 |
+| 7 |  [anomalyco/blood](https://github.com/anomalyco/blood)| 27.9k | 🔺16442 |
+| 8 |  [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill)| 91.3k | 🔺14732 |
+| 9 |  [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip)| 25.7k | 🔺14615 |
+| 10 |  [the-shop/mitnc](https://github.com/the-shop/mitnc)| 26.3k | 🔺14445 |
+| 11 |  [blader/humanizer](https://github.com/blader/humanizer)| 86k | 🔺14418 |
+| 12 |  [vectorize-io/hindsight](https://github.com/vectorize-io/hindsight)| 77.2k | 🔺13887 |
+| 13 |  [cursor/plugins](https://github.com/cursor/plugins)| 32.4k | 🔺13631 |
+| 14 |  [storytold/craft-anything](https://github.com/storytold/craft-anything)| 57.5k | 🔺13422 |
+| 15 |  [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)| 76.5k | 🔺13046 |
+| 16 |  [gary23w/f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)| 14.6k | 🔺11303 |
+| 17 |  [mksglu/context-mode](https://github.com/mksglu/context-mode)| 45.3k | 🔺10906 |
+| 18 |  [fursonek/smooth](https://github.com/fursonek/smooth)| 13.1k | 🔺10520 |
+| 19 |  [jonathanmuller/NoModem](https://github.com/jonathanmuller/NoModem)| 12.4k | 🔺10259 |
+| 20 |  [Alishahryar1/free-claude-code](https://github.com/Alishahryar1/free-claude-code)| 82.9k | 🔺10086 |
+| 21 |  [HeyPuter/everything](https://github.com/HeyPuter/everything)| 18.7k | 🔺9365 |
+| 22 |  [kunkundi/crossdesk](https://github.com/kunkundi/crossdesk)| 15.1k | 🔺9317 |
+| 23 |  [langbot-app/LangBot](https://github.com/langbot-app/LangBot)| 28.1k | 🔺8951 |
+| 24 |  [hugohe3/ppt-master](https://github.com/hugohe3/ppt-master)| 87.8k | 🔺8940 |
+| 25 |  [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor)| 70k | 🔺8714 |
+| 26 |  [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)| 19.2k | 🔺8530 |
+| 27 |  [OpenMontageInc/OpenMontage](https://github.com/OpenMontageInc/OpenMontage)| 92.1k | 🔺8420 |
+| 28 |  [alesha-pro/llm.asm](https://github.com/alesha-pro/llm.asm)| 9.9k | 🔺7777 |
+| 29 |  [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills)| 69.8k | 🔺7723 |
+| 30 |  [HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)| 10k | 🔺7697 |
 
 **注**: 数据统计参见github:https://github.com/OpenGithubs/github-monthly-rank
 
-<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.11.01-2026.11.30 月榜项目详情</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
+<h2 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.3em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(239, 112, 96);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2026.12.02-2026.12.31 月榜项目详情</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h2>
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">1.  https://github.com/Gathin23/cleanyourtv</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">1.  https://github.com/ccch1mneyyy/dsh-Go</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：61.2k
-- 🔺 上周增长数量：1635⭐
-- 🔺 上月增长数量：56153⭐
-- 📅 开源时间：2026-10-20
-- 📝 项目描述：Debloat any Android or Google TV over Wi-Fi and get an Apple TV-style home.
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2.  https://github.com/pingdotgg/t3code</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：80.7k
+- ⭐ 总星标数量：85.9k
 - 🔺 上周增长数量：15661⭐
-- 🔺 上月增长数量：54361⭐
-- 🔺 上月增长率：206%
-- 📅 开源时间：2026-02-09
-- 📝 项目描述：The best way to control Claude Code, Codex and more from any computer or phone
+- 🔺 上月增长数量：57779⭐
+- 🔺 上月增长率：205%
+- 📅 开源时间：2026-10-31
+- 📝 项目描述：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">3.  https://github.com/cloudflare/security-audit-skill</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">2.  https://github.com/walidboulanouar/freefall</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：78.8k
-- 🔺 上周增长数量：3005⭐
-- 🔺 上月增长数量：51214⭐
-- 🔺 上月增长率：185%
+- ⭐ 总星标数量：47.6k
+- 🔺 上周增长数量：6164⭐
+- 🔺 上月增长数量：41478⭐
+- 📅 开源时间：2026-12-16
+- 📝 项目描述：The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">3.  https://github.com/wrong-nebula/forma</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：42.4k
+- 🔺 上周增长数量：6440⭐
+- 🔺 上月增长数量：37548⭐
+- 📅 开源时间：2026-12-04
+- 📝 项目描述：A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">4.  https://github.com/anthropics/rattle</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：34.5k
+- 🔺 上周增长数量：3208⭐
+- 🔺 上月增长数量：27299⭐
+- 📅 开源时间：2026-12-19
+- 📝 项目描述：
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">5.  https://github.com/tiann/iDroid</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：24k
+- 🔺 上周增长数量：5227⭐
+- 🔺 上月增长数量：19355⭐
+- 📅 开源时间：2026-12-11
+- 📝 项目描述：Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">6.  https://github.com/mvanhorn/last30days-skill</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：88.4k
+- 🔺 上周增长数量：2556⭐
+- 🔺 上月增长数量：17732⭐
+- 🔺 上月增长率：25%
+- 📅 开源时间：2026-01-24
+- 📝 项目描述：The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">7.  https://github.com/anomalyco/blood</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：27.9k
+- 🔺 上周增长数量：16442⭐
+- 🔺 上月增长数量：16442⭐
+- 📅 开源时间：2026-12-12
+- 📝 项目描述：A stupidly fast language for building anything.
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">8.  https://github.com/cloudflare/security-audit-skill</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：91.3k
+- 🔺 上周增长数量：1725⭐
+- 🔺 上月增长数量：14732⭐
+- 🔺 上月增长率：19%
 - 📅 开源时间：2026-06-18
 - 📝 项目描述：A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">4.  https://github.com/boykopovar/AnyPS5</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">9.  https://github.com/zhouxiaoka/autoclip</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：62.1k
-- 🔺 上周增长数量：4515⭐
-- 🔺 上月增长数量：36037⭐
-- 🔺 上月增长率：138%
-- 📅 开源时间：2026-08-04
-- 📝 项目描述：Tool for automatic PS5 executables porting to Linux and Windows
+- ⭐ 总星标数量：25.7k
+- 🔺 上周增长数量：1145⭐
+- 🔺 上月增长数量：14615⭐
+- 🔺 上月增长率：131%
+- 📅 开源时间：2025-07-08
+- 📝 项目描述：AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">5.  https://github.com/heygen-com/hyperframes</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">10.  https://github.com/the-shop/mitnc</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：90.7k
-- 🔺 上周增长数量：3776⭐
-- 🔺 上月增长数量：30451⭐
-- 🔺 上月增长率：50%
-- 📅 开源时间：2026-03-10
-- 📝 项目描述：Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+- ⭐ 总星标数量：26.3k
+- 🔺 上周增长数量：7206⭐
+- 🔺 上月增长数量：14445⭐
+- 📅 开源时间：2026-12-21
+- 📝 项目描述：MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">6.  https://github.com/ccch1mneyyy/dsh-Go</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">11.  https://github.com/blader/humanizer</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：32.6k
-- 🔺 上周增长数量：9957⭐
-- 🔺 上月增长数量：30208⭐
-- 📅 开源时间：2026-10-31
-- 📝 项目描述：dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">7.  https://github.com/storytold/artcraft</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：42.4k
-- 🔺 上周增长数量：778⭐
-- 🔺 上月增长数量：28530⭐
-- 🔺 上月增长率：205%
-- 📅 开源时间：2022-04-01
-- 📝 项目描述：ArtCraft is an intentional crafting engine for artists, designers, and filmmakers
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">8.  https://github.com/wheresryan22/anatomy</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：29.4k
-- 🔺 上周增长数量：1126⭐
-- 🔺 上月增长数量：26203⭐
-- 🔺 上月增长率：831%
-- 📅 开源时间：2026-10-12
-- 📝 项目描述：An agent skill for creating detailed, interactive isometric illustrations of real-world machines and complex systems. Generates polished SVGs with optional WebGL shaders and 3D effects.
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">9.  https://github.com/cathrynlavery/diagram-design</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：73.7k
-- 🔺 上周增长数量：5205⭐
-- 🔺 上月增长数量：26049⭐
-- 🔺 上月增长率：54%
-- 📅 开源时间：2026-04-17
-- 📝 项目描述：Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">10.  https://github.com/tashfeenahmed/freellmapi</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：58.8k
-- 🔺 上周增长数量：3647⭐
-- 🔺 上月增长数量：25926⭐
-- 🔺 上月增长率：78%
-- 📅 开源时间：2026-04-21
-- 📝 项目描述：10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">11.  https://github.com/deepseek-ai/dsh-superagent-prototype</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：24.7k
-- 🔺 上周增长数量：845⭐
-- 🔺 上月增长数量：22546⭐
-- 📅 开源时间：2026-11-01
-- 📝 项目描述：Towards a More Autonomous Agent System
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">12.  https://github.com/HKUDS/DeepTutor</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：63.2k
-- 🔺 上周增长数量：2437⭐
-- 🔺 上月增长数量：22126⭐
-- 🔺 上月增长率：53%
-- 📅 开源时间：2025-12-28
-- 📝 项目描述：DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">13.  https://github.com/hugohe3/ppt-master</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：80.5k
-- 🔺 上周增长数量：1893⭐
-- 🔺 上月增长数量：21230⭐
-- 🔺 上月增长率：35%
-- 📅 开源时间：2025-12-10
-- 📝 项目描述：AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">14.  https://github.com/Nutlope/hallmark</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：61.5k
-- 🔺 上周增长数量：3565⭐
-- 🔺 上月增长数量：20765⭐
-- 📅 开源时间：2026-04-28
-- 📝 项目描述：Anti-AI-slop design skill for Claude Code, Cursor, and Codex.
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">15.  https://github.com/facebook/astryx</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：33.3k
-- 🔺 上周增长数量：2791⭐
-- 🔺 上月增长数量：19734⭐
-- 🔺 上月增长率：145%
-- 📅 开源时间：2026-01-10
-- 📝 项目描述：An open source design system that's fully customizable and agent ready
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">16.  https://github.com/heydamir/unslop</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：22.2k
-- 🔺 上周增长数量：6209⭐
-- 🔺 上月增长数量：18774⭐
-- 📅 开源时间：2026-11-01
-- 📝 项目描述：A Claude skill that turns vibecoded, AI-looking UI into a designed interface
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">17.  https://github.com/blader/humanizer</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：73.9k
-- 🔺 上周增长数量：2746⭐
-- 🔺 上月增长数量：18517⭐
-- 🔺 上月增长率：33%
+- ⭐ 总星标数量：86k
+- 🔺 上周增长数量：2816⭐
+- 🔺 上月增长数量：14418⭐
+- 🔺 上月增长率：20%
 - 📅 开源时间：2026-01-18
 - 📝 项目描述：Agent skill that removes signs of AI-generated writing from text
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">18.  https://github.com/bilawalsidhu/gods-eye-view</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">12.  https://github.com/vectorize-io/hindsight</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：67k
-- 🔺 上周增长数量：1083⭐
-- 🔺 上月增长数量：17466⭐
-- 🔺 上月增长率：35%
-- 📅 开源时间：2026-06-23
-- 📝 项目描述：God's Eye View: a spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe. Official site: godseyeview.ai
+- ⭐ 总星标数量：77.2k
+- 🔺 上周增长数量：1196⭐
+- 🔺 上月增长数量：13887⭐
+- 📅 开源时间：2025-10-30
+- 📝 项目描述：Hindsight: Agent Memory That Learns
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">19.  https://github.com/Alishahryar1/free-claude-code</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">13.  https://github.com/cursor/plugins</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：73.3k
-- 🔺 上周增长数量：1426⭐
-- 🔺 上月增长数量：15958⭐
-- 🔺 上月增长率：27%
-- 📅 开源时间：2026-01-29
-- 📝 项目描述：Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
+- ⭐ 总星标数量：32.4k
+- 🔺 上周增长数量：5026⭐
+- 🔺 上月增长数量：13631⭐
+- 🔺 上月增长率：72%
+- 📅 开源时间：2026-01-23
+- 📝 项目描述：Cursor plugin specification and official plugins
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">20.  https://github.com/storytold/wordcraft</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">14.  https://github.com/storytold/craft-anything</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：18.6k
-- 🔺 上周增长数量：336⭐
-- 🔺 上月增长数量：15503⭐
-- 🔺 上月增长率：498%
-- 📅 开源时间：2026-10-11
-- 📝 项目描述：WordCraft: an open-source, clean-room word processor in pure Rust
+- ⭐ 总星标数量：57.5k
+- 🔺 上周增长数量：2258⭐
+- 🔺 上月增长数量：13422⭐
+- 📅 开源时间：2026-10-31
+- 📝 项目描述：Craft Anything: understand how any software works, and craft your own.
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">21.  https://github.com/DuarteSantos8/openGym</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">15.  https://github.com/HKUDS/CLI-Anything</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：24.2k
-- 🔺 上周增长数量：1318⭐
-- 🔺 上月增长数量：15068⭐
-- 🔺 上月增长率：164%
-- 📅 开源时间：2026-07-19
-- 📝 项目描述：Open-source gym & body-weight tracker, now in the App Store (iPhone + Apple Watch) and as an Android APK. Plan routines, log workouts, see which muscles are trained, import from Strong/Hevy/FitNotes. Self-host it or use it on the phone alone.
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">22.  https://github.com/emilkowalski/skills</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：60k
-- 🔺 上周增长数量：1861⭐
-- 🔺 上月增长数量：15010⭐
-- 🔺 上月增长率：33%
-- 📅 开源时间：2026-03-16
-- 📝 项目描述：Skills for Designers and Engineers.
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">23.  https://github.com/Donchitos/Claude-Code-Game-Studios</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：41.4k
-- 🔺 上周增长数量：1210⭐
-- 🔺 上月增长数量：14672⭐
-- 🔺 上月增长率：54%
-- 📅 开源时间：2026-02-12
-- 📝 项目描述：Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">24.  https://github.com/deepseek-ai/DeepInfer</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：26.4k
-- 🔺 上周增长数量：160⭐
-- 🔺 上月增长数量：14457⭐
-- 📅 开源时间：2026-10-21
-- 📝 项目描述：DeepInfer: High-performance, large-scale inference framework for DeepSeek models
-
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">25.  https://github.com/HKUDS/CLI-Anything</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
-
-- ⭐ 总星标数量：66.2k
-- 🔺 上周增长数量：5827⭐
-- 🔺 上月增长数量：14387⭐
-- 🔺 上月增长率：27%
+- ⭐ 总星标数量：76.5k
+- 🔺 上周增长数量：964⭐
+- 🔺 上月增长数量：13046⭐
+- 🔺 上月增长率：20%
 - 📅 开源时间：2026-03-08
 - 📝 项目描述："CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">26.  https://github.com/rohitg00/ai-engineering-from-scratch</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">16.  https://github.com/gary23w/f-ck_data_brokers</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：80.5k
-- 🔺 上周增长数量：945⭐
-- 🔺 上月增长数量：14377⭐
-- 🔺 上月增长率：21%
-- 📅 开源时间：2026-03-19
-- 📝 项目描述：Learn AI Engineering! Learn it. Build it. Ship it for others.
+- ⭐ 总星标数量：14.6k
+- 🔺 上周增长数量：3240⭐
+- 🔺 上月增长数量：11303⭐
+- 📅 开源时间：2026-12-01
+- 📝 项目描述：f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">27.  https://github.com/JustVugg/colibri</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">17.  https://github.com/mksglu/context-mode</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：53.6k
-- 🔺 上周增长数量：1403⭐
-- 🔺 上月增长数量：12601⭐
-- 🔺 上月增长率：30%
-- 📅 开源时间：2026-07-01
-- 📝 项目描述：A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.
+- ⭐ 总星标数量：45.3k
+- 🔺 上周增长数量：1202⭐
+- 🔺 上月增长数量：10906⭐
+- 🔺 上月增长率：31%
+- 📅 开源时间：2026-02-23
+- 📝 项目描述：Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">28.  https://github.com/mvanhorn/last30days-skill</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">18.  https://github.com/fursonek/smooth</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：75.6k
-- 🔺 上周增长数量：4955⭐
-- 🔺 上月增长数量：11737⭐
-- 🔺 上月增长率：18%
-- 📅 开源时间：2026-01-24
-- 📝 项目描述：AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+- ⭐ 总星标数量：13.1k
+- 🔺 上周增长数量：10520⭐
+- 🔺 上月增长数量：10520⭐
+- 📅 开源时间：2026-12-26
+- 📝 项目描述：A bar, home panel, Start and window switcher for Windows 11, written in Rust
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">29.  https://github.com/pengchujin/aerial-tv</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">19.  https://github.com/jonathanmuller/NoModem</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：13.4k
-- 🔺 上周增长数量：798⭐
-- 🔺 上月增长数量：11367⭐
-- 📅 开源时间：2026-10-22
-- 📝 项目描述：给国产电视的一块干净桌面：参照 tvOS 设计的开源 Android TV 桌面，没有广告，开机自动接管。A tvOS-style launcher for Xiaomi, TCL and other China-market TVs.
+- ⭐ 总星标数量：12.4k
+- 🔺 上周增长数量：1958⭐
+- 🔺 上月增长数量：10259⭐
+- 📅 开源时间：2026-12-19
+- 📝 项目描述：LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.
 
-<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">30.  https://github.com/MadsLorentzen/ai-job-search</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">20.  https://github.com/Alishahryar1/free-claude-code</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
 
-- ⭐ 总星标数量：73.6k
-- 🔺 上周增长数量：1062⭐
-- 🔺 上月增长数量：11266⭐
-- 📅 开源时间：2026-03-18
-- 📝 项目描述：The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.
+- ⭐ 总星标数量：82.9k
+- 🔺 上周增长数量：1212⭐
+- 🔺 上月增长数量：10086⭐
+- 🔺 上月增长率：13%
+- 📅 开源时间：2026-01-29
+- 📝 项目描述：Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">21.  https://github.com/HeyPuter/everything</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：18.7k
+- 🔺 上周增长数量：7383⭐
+- 🔺 上月增长数量：9365⭐
+- 🔺 上月增长率：100%
+- 📅 开源时间：2026-10-18
+- 📝 项目描述：We're rebuilding and open-sourcing the world’s software from scratch.
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">22.  https://github.com/kunkundi/crossdesk</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：15.1k
+- 🔺 上周增长数量：472⭐
+- 🔺 上月增长数量：9317⭐
+- 🔺 上月增长率：160%
+- 📅 开源时间：2026-08-31
+- 📝 项目描述：A lightweight, cross-platform remote desktop software with support for Web Client access
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">23.  https://github.com/langbot-app/LangBot</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：28.1k
+- 🔺 上周增长数量：1454⭐
+- 🔺 上月增长数量：8951⭐
+- 🔺 上月增长率：46%
+- 📅 开源时间：2022-12-07
+- 📝 项目描述：AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">24.  https://github.com/hugohe3/ppt-master</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：87.8k
+- 🔺 上周增长数量：1518⭐
+- 🔺 上月增长数量：8940⭐
+- 🔺 上月增长率：11%
+- 📅 开源时间：2025-12-10
+- 📝 项目描述：AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo He
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">25.  https://github.com/HKUDS/DeepTutor</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：70k
+- 🔺 上周增长数量：1269⭐
+- 🔺 上月增长数量：8714⭐
+- 🔺 上月增长率：14%
+- 📅 开源时间：2025-12-28
+- 📝 项目描述：DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">26.  https://github.com/google-labs-code/stitch-skills</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：19.2k
+- 🔺 上周增长数量：462⭐
+- 🔺 上月增长数量：8530⭐
+- 🔺 上月增长率：80%
+- 📅 开源时间：2026-01-17
+- 📝 项目描述：A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">27.  https://github.com/OpenMontageInc/OpenMontage</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：92.1k
+- 🔺 上周增长数量：1413⭐
+- 🔺 上月增长数量：8420⭐
+- 📅 开源时间：2026-03-29
+- 📝 项目描述：Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">28.  https://github.com/alesha-pro/llm.asm</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：9.9k
+- 🔺 上周增长数量：501⭐
+- 🔺 上月增长数量：7777⭐
+- 📅 开源时间：2026-11-28
+- 📝 项目描述：Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">29.  https://github.com/coreyhaines31/marketingskills</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：69.8k
+- 🔺 上周增长数量：2204⭐
+- 🔺 上月增长数量：7723⭐
+- 📅 开源时间：2026-01-16
+- 📝 项目描述：Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
+
+<h3 style="margin-top: 30px;margin-bottom: 15px;font-weight: bold;border-bottom: 2px solid rgb(239, 112, 96);font-size: 1.0em;"><span style="display: none;"></span><span style="display: inline-block;background: rgb(139, 132, 156);color: rgb(255, 255, 255);padding: 3px 10px 1px;border-top-right-radius: 3px;border-top-left-radius: 3px;margin-right: 3px;">30.  https://github.com/HKUDS/Game-Anything</span><span style="display: inline-block;vertical-align: bottom;border-bottom: 36px solid #efebe9;border-right: 20px solid transparent;"> </span></h3>
+
+- ⭐ 总星标数量：10k
+- 🔺 上周增长数量：1155⭐
+- 🔺 上月增长数量：7697⭐
+- 📅 开源时间：2026-12-08
+- 📝 项目描述：Game-Anything: Play Games. Learn Anything
 
 
 
@@ -361,7 +354,7 @@
 <center><span style="color: orangered">▲关注公众号"开源推荐官"，洞察Github开源社区动态</span><center>
 <br/>
 <center><span><img class="avatar-img " style="width:450px;height:250px;" src="http://photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
-width:450px;height:250px;" src="http://photocdn.tv.sohu.com/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
+om/img/q_mini/20250620/pic_org_bb5f9d1c-8551-4f8e-8719-b729a4e2e3e4.png" alt=""></span><center>
 ��源项目,请关注微信&公众号
 
 <center><span style="color: orangered">欢迎添加微信好友共同学习进步，微信号：open_github</center>
